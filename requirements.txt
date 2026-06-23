@@ -1,0 +1,8 @@
+langchain
+langchain-groq
+langgraph
+streamlit
+wikipedia
+PyPDF2
+plotly
+python-dotenv
